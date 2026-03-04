@@ -10,7 +10,6 @@ public class MatrixSum {
 
         int[][] matrix = new int[n][n];
 
-        // Input matrix
         System.out.println("Enter matrix elements:");
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < n; j++) {
@@ -18,7 +17,6 @@ public class MatrixSum {
             }
         }
 
-        // Sum of rows
         System.out.println("\nSum of rows:");
         for (int i = 0; i < n; i++) {
             int rowSum = 0;
@@ -28,7 +26,7 @@ public class MatrixSum {
             System.out.println("Row " + (i + 1) + " sum = " + rowSum);
         }
 
-        // Sum of columns
+
         System.out.println("\nSum of columns:");
         for (int j = 0; j < n; j++) {
             int colSum = 0;
@@ -38,13 +36,12 @@ public class MatrixSum {
             System.out.println("Column " + (j + 1) + " sum = " + colSum);
         }
 
-        // Diagonal sums
         int forwardDiagonal = 0;
         int reverseDiagonal = 0;
 
         for (int i = 0; i < n; i++) {
-            forwardDiagonal += matrix[i][i];           // main diagonal
-            reverseDiagonal += matrix[i][n - 1 - i];  // reverse diagonal
+            forwardDiagonal += matrix[i][i];          
+            reverseDiagonal += matrix[i][n - 1 - i]; 
         }
 
         System.out.println("\nForward diagonal sum = " + forwardDiagonal);
@@ -53,3 +50,4 @@ public class MatrixSum {
         input.close();
     }
 }
+
